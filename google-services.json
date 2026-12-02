@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "12452013990",
+    "project_id": "gen-lang-client-0742260064",
+    "storage_bucket": "gen-lang-client-0742260064.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12452013990:android:7459963afbb4cee6005167",
+        "android_client_info": {
+          "package_name": "com.example.gharfalo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "12452013990-hqmm90799cr2ps2li7q8bf5l7dji27if.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gharfalo",
+            "certificate_hash": "37925d63566d56a5acb2766e88d46e59c663c20a"
+          }
+        },
+        {
+          "client_id": "12452013990-6cmpn2arbaea604ieseb7m1m6fqcrh0a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAYWbUF0SW4wFNyHBYQm6NlX43WQNJtz8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "12452013990-6cmpn2arbaea604ieseb7m1m6fqcrh0a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
